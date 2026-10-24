@@ -3,3 +3,7 @@
 *.pyd
 __py
 **/__pycache__/
+baseline/
+click_experiment/
+data/
+mobile_sam.egg-info/
