@@ -7,3 +7,6 @@ baseline/
 click_experiment/
 data/
 mobile_sam.egg-info/
+placement_comparison*
+*.png
+*.csv

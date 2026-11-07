@@ -1,0 +1,68 @@
+[
+  {
+    "condition": "well_placed",
+    "click_count": 1,
+    "images": 80,
+    "trials": 400,
+    "mean_iou": 0.8942122833100078,
+    "std_iou_across_image_means": 0.16013397709976,
+    "mean_encode_seconds": 0.885048992387501,
+    "mean_predict_seconds": 0.046181639432497264,
+    "mean_total_seconds": 0.9312306318199982
+  },
+  {
+    "condition": "well_placed",
+    "click_count": 3,
+    "images": 80,
+    "trials": 400,
+    "mean_iou": 0.9339029876873717,
+    "std_iou_across_image_means": 0.1179148721347623,
+    "mean_encode_seconds": 0.885048992387501,
+    "mean_predict_seconds": 0.04661880090250037,
+    "mean_total_seconds": 0.9316677932900014
+  },
+  {
+    "condition": "well_placed",
+    "click_count": 5,
+    "images": 80,
+    "trials": 400,
+    "mean_iou": 0.9433319250635104,
+    "std_iou_across_image_means": 0.10618090697156261,
+    "mean_encode_seconds": 0.885048992387501,
+    "mean_predict_seconds": 0.0486125605124991,
+    "mean_total_seconds": 0.9336615529000001
+  },
+  {
+    "condition": "miss_15px",
+    "click_count": 1,
+    "images": 80,
+    "trials": 400,
+    "mean_iou": 0.018598101659342357,
+    "std_iou_across_image_means": 0.07563976930717185,
+    "mean_encode_seconds": 0.885048992387501,
+    "mean_predict_seconds": 0.04524238548750091,
+    "mean_total_seconds": 0.9302913778750019
+  },
+  {
+    "condition": "miss_15px",
+    "click_count": 3,
+    "images": 80,
+    "trials": 400,
+    "mean_iou": 0.030760756402728875,
+    "std_iou_across_image_means": 0.09186416116783504,
+    "mean_encode_seconds": 0.885048992387501,
+    "mean_predict_seconds": 0.046340894350000356,
+    "mean_total_seconds": 0.9313898867375013
+  },
+  {
+    "condition": "miss_15px",
+    "click_count": 5,
+    "images": 80,
+    "trials": 400,
+    "mean_iou": 0.03312505626773595,
+    "std_iou_across_image_means": 0.09955482419485615,
+    "mean_encode_seconds": 0.885048992387501,
+    "mean_predict_seconds": 0.04784328926250041,
+    "mean_total_seconds": 0.9328922816500014
+  }
+]
