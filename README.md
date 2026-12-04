@@ -1,11 +1,12 @@
 # CS6680 Readme
-Relevant Files
-Files                                      | Purpose |
-benchmark.py| Ran MobileSAM against files |
-benchmark_metrics.py | Assesed MobileSAM against cutouts provided by the dataset|
-MobileSAM_Click_Comparison.ipynb | Developed to view stats with examples comparing quality of a single click|
-MobileSAM_Enhanced_Metrics.ipynb | Developed to view stats with examples comparing Precision, Recall and F-Score|
-MobileSAM_Placement_Multi.ipynb | Developed to view stats with examples comparing  quality of click with multiple clicks|
+## Relevant Files
+| File | Purpose |
+|---|---|
+| [benchmark.py](./benchmark.py) | Evaluated MobileSAM’s segmentation accuracy using IoU. |
+| [benchmark_metrics.py](./benchmark_metrics.py) | Evaluated predictions against dataset annotations using IoU, precision, recall, and boundary F-score. |
+| [MobileSAM_Click_Comparison.ipynb](./MobileSAM_Click_Comparison.ipynb) | Visualized single-click results with examples comparing click placement. |
+| [MobileSAM_Enhanced_Metrics.ipynb](./MobileSAM_Enhanced_Metrics.ipynb) | Visualized precision, recall, and boundary F-score. |
+| [MobileSAM_Placement_Multi.ipynb](./MobileSAM_Placement_Multi.ipynb) | Compared segmentation accuracy across click counts and placement conditions. |
 
 <p float="center">
   <img src="assets/logo2.png?raw=true" width="99.1%" />
