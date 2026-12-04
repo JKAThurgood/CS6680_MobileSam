@@ -1,3 +1,12 @@
+# CS6680 Readme
+Relevant Files
+Files                                      | Purpose |
+benchmark.py| Ran MobileSAM against files |
+benchmark_metrics.py | Assesed MobileSAM against cutouts provided by the dataset|
+MobileSAM_Click_Comparison.ipynb | Developed to view stats with examples comparing quality of a single click|
+MobileSAM_Enhanced_Metrics.ipynb | Developed to view stats with examples comparing Precision, Recall and F-Score|
+MobileSAM_Placement_Multi.ipynb | Developed to view stats with examples comparing  quality of click with multiple clicks|
+
 <p float="center">
   <img src="assets/logo2.png?raw=true" width="99.1%" />
 </p>
