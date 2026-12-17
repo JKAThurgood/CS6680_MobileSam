@@ -7,7 +7,7 @@
 | [MobileSAM_Click_Comparison.ipynb](./MobileSAM_Click_Comparison.ipynb) | Visualized single-click results with examples comparing click placement. |
 | [MobileSAM_Enhanced_Metrics.ipynb](./MobileSAM_Enhanced_Metrics.ipynb) | Visualized precision, recall, and boundary F-score. |
 | [MobileSAM_Placement_Multi.ipynb](./MobileSAM_Placement_Multi.ipynb) | Compared segmentation accuracy across click counts and placement conditions. |
-
+AI aided in the development of the these files
 <p float="center">
   <img src="assets/logo2.png?raw=true" width="99.1%" />
 </p>

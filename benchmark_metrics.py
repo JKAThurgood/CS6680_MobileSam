@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """CPU MobileSAM / Oxford Pets benchmark.
-Run from your MobileSAM folder:
+Run from MobileSAM folder:
   python benchmark_metrics.py --download --images 20 --clicks 1 --output placement_metrics
   python benchmark_metrics.py --images 20 --clicks 1 3 5 --output placement_metrics
 Downloads the full Oxford Pets dataset (~800 MB compressed), not just the subset.
